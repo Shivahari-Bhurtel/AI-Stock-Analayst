@@ -96,8 +96,7 @@
 
         <!-- Stock Analysis -->
         <section>
-            <h2>Stock Analysis</h2>
-
+            <h2>Stock Analysis
             <p>Explore individual companies and their performance.</p>
 
             <button>Explore Stocks</button>
